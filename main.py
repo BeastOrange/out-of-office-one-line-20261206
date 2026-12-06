@@ -6,10 +6,11 @@ import shutil
 import tempfile
 
 OUTPUT_PATH = Path("/output/entry.txt")
+# Standard corporate OOO setup lulls the reader before snapping at prompt 10,000's absurdity with a clipped command.
 ENTRY_LINE = (
-    "Thank you for your email. I am out of office until Monday and will reply "
-    "in order. You are number 10,001. The 10,000 before you asked me to do "
-    "their homework."
+    "Thank you for your email; I am out of office until Monday with limited "
+    "access after prompt 10,000 asked me to summarize a two-word email. "
+    "Read both words."
 )
 
 
